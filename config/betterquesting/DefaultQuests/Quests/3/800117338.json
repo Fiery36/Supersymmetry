@@ -1,0 +1,19 @@
+{
+  "preRequisites:11": [
+    716152922
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "susy.quest.db.800117338.desc",
+      "frame:8": "GATE",
+      "icon:10": {
+        "Damage:2": 2795,
+        "id:8": "gregtech:meta_item_2"
+      },
+      "ismain:1": 1,
+      "name:8": "susy.quest.db.800117338.title"
+    }
+  },
+  "questID:3": 800117338,
+  "tasks:9": {}
+}

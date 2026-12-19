@@ -1,6 +1,9 @@
 {
+  "preRequisiteTypes:7": [
+    1
+  ],
   "preRequisites:11": [
-    1556412238
+    1169987016
   ],
   "properties:10": {
     "betterquesting:10": {
@@ -21,11 +24,6 @@
         "0:10": {
           "Count:3": 1,
           "Damage:2": 8269,
-          "id:8": "gregtech:meta_dust"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 15157,
           "id:8": "gregtech:meta_dust"
         }
       },

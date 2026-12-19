@@ -1,0 +1,36 @@
+{
+  "preRequisites:11": [
+    1926801812,
+    187048417
+  ],
+  "properties:10": {
+    "betterquesting:10": {
+      "desc:8": "susy.quest.db.1115373467.desc",
+      "frame:8": "GATE",
+      "icon:10": {
+        "Damage:2": 2961,
+        "id:8": "gregtech:meta_item_2"
+      },
+      "ismain:1": 1,
+      "name:8": "susy.quest.db.1115373467.title"
+    }
+  },
+  "questID:3": 1115373467,
+  "tasks:9": {
+    "0:10": {
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 2961,
+          "id:8": "gregtech:meta_item_2"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 2962,
+          "id:8": "gregtech:meta_item_2"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}
