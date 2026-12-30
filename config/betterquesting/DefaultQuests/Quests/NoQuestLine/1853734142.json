@@ -3,6 +3,7 @@
     "betterquesting:10": {
       "desc:8": "susy.quest.db.1853734142.desc",
       "icon:10": {
+        "Count:3": 1,
         "id:8": "minecraft:nether_star"
       },
       "name:8": "susy.quest.db.1853734142.title"
@@ -11,6 +12,7 @@
   "questID:3": 1853734142,
   "tasks:9": {
     "0:10": {
+      "index:3": 0,
       "taskID:8": "bq_standard:checkbox"
     }
   }

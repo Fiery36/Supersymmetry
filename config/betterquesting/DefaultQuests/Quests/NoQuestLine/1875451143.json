@@ -7,6 +7,7 @@
     "betterquesting:10": {
       "desc:8": "susy.quest.db.1875451143.desc",
       "icon:10": {
+        "Count:3": 1,
         "id:8": "minecraft:nether_star"
       },
       "issilent:1": 1,
